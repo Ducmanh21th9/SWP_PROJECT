@@ -1,0 +1,6 @@
+{
+  "name": "FreshConnect AI",
+  "description": "A precision supply chain platform for agricultural industry featuring AI-driven demand forecasting, logistics orchestration, and supplier management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
